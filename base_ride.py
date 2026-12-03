@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
 class Ride(ABC):
-    def __init__(self, distance_km, is_completed):
+    def __init__(self, distance_km):
         self.distance_km = distance_km
         self.is_completed = False
 

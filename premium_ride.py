@@ -5,7 +5,7 @@ class PremiumRide(Ride):
 
 
     def __init__(self, distance_km, snack):
-        super().__init__(distance_km, is_completed=False)
+        super().__init__(distance_km)
         self.__complimentary_snack = snack
         self.__base_rate = 15.00
 
@@ -19,7 +19,7 @@ class PremiumRide(Ride):
 
 
     def complete_ride(self):
-        print("VIP RECEIPT")
+        print("=== VIP RECEIPT ===")
         print("Total Fare: PHP", self.calculate_fare())
         print("Complimentary Snack:", self.__complimentary_snack)
         print("")

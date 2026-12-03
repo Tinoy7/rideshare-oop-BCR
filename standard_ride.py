@@ -3,7 +3,7 @@ from base_ride import Ride
 
 class StandardRide(Ride):
     def __init__(self, distance_km):
-        super().__init__(distance_km, is_completed=False)
+        super().__init__(distance_km)
         self.__base_rate = 5.00
 
     def calculate_fare(self):
