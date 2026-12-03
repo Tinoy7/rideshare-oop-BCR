@@ -3,7 +3,7 @@ from base_ride import Ride
 
 class StandardRide(Ride):
     def __init__(self, distance_km):
-        super().__init__(distance_km)
+        super().__init__(distance_km, is_completed=False)
         self.__base_rate = 5.00
 
     def calculate_fare(self):
@@ -14,3 +14,4 @@ class StandardRide(Ride):
 
     def complete_ride(self):
         print(f"=== STANDARD RECEIPT ===\nFare: Php{self.calculate_fare():.2f}")
+        print("")
